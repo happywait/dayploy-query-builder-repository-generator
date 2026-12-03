@@ -14,7 +14,8 @@
     "require-dev": {
         "symfony/class-loader": "2.3.*",
         "nyholm/symfony-bundle-test": "^3.0",
-        "phpunit/phpunit": "^10.3"
+        "phpunit/phpunit": "^10.3",
+        "symfony/validator": "^7.4|^8.0"
     },
     "require": {
         "php": "^8.3",

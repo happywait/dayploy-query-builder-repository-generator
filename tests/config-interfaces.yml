@@ -1,0 +1,2 @@
+query_builder_repository_generator:
+  use_interfaces: true

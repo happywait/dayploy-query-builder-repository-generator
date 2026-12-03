@@ -18,14 +18,16 @@ use Symfony\Contracts\Cache\ItemInterface;
 {% if useInterfaces %}
 use Tbn\QueryBuilderRepositoryGeneratorBundle\Interface\FilterByInterface;
 use Tbn\QueryBuilderRepositoryGeneratorBundle\Interface\FilterInInterface;
+{% if idType %}
 use Tbn\QueryBuilderRepositoryGeneratorBundle\Interface\QueryBuilderGeneratedInterface;
+{% endif %}
 {% endif %}
 
 /**
  * Generated class for filter query builders
  *
  */
-class {{ entityClassname }}Base extends {{ extendClass }}{% if useInterfaces %} implements FilterByInterface, FilterInInterface, QueryBuilderGeneratedInterface{% endif %}
+class {{ entityClassname }}Base extends {{ extendClass }}{% if useInterfaces %} implements FilterByInterface, FilterInInterface{% if idType %}, QueryBuilderGeneratedInterface{% endif %}{% endif %}
 {
     const NAME = '{{ entityDql }}';
     protected static $parameterIndex = 0;
